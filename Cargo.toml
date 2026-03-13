@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = ["host", "methods", "bv-core", "bv-capture"]
+
+[workspace.dependencies]
+bv-core = { path = "bv-core" }
+risc0-build = { version = "3.0" }
+risc0-zkvm = { version = "3.0" }
+serde = { version = "1.0", features = ["derive"] }
+bincode = "1.3.3"
+thiserror = "1.0"
+anyhow = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+zune-jpeg = "0.5"
+zune-core = "0.5"
+
+[profile.dev]
+opt-level = 3
+
+[profile.dev.build-override]
+opt-level = 3
+
+[profile.release]
+debug = 1
+lto = true
+
+[profile.release.build-override]
+opt-level = 3

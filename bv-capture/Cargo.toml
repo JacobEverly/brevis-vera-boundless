@@ -1,0 +1,23 @@
+[package]
+name    = "bv-capture"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bv-core   = { workspace = true }
+thiserror = { workspace = true }
+sha2      = { workspace = true }
+image     = { workspace = true }
+zune-jpeg = { workspace = true }
+zune-core = { workspace = true }
+hex       = { workspace = true }
+p256      = { version = "0.13", features = ["ecdsa", "pkcs8", "pem"] }
+rand      = "0.8"
+c2pa         = "0.75"
+coset        = "0.4"
+ciborium     = "0.2"
+serde_json   = "1.0"
+x509-parser  = { version = "0.18", features = ["verify"] }
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,21 @@
+[package]
+name = "brevis-vera-host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+brevis-vera-methods = { path = "../methods" }
+bv-core = { workspace = true }
+bv-capture = { path = "../bv-capture" }
+risc0-zkvm = { workspace = true }
+boundless-market = { version = "1.3" }
+anyhow = { workspace = true }
+serde = { workspace = true }
+hex = { workspace = true }
+clap = { version = "4.5", features = ["derive", "env"] }
+dotenvy = "0.15"
+tokio = { version = "1.39", features = ["full"] }
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+url = "2.5"
+serde_json = "1.0"
+alloy = { version = "1.0", default-features = false, features = ["signers", "signer-local"] }
